@@ -8,6 +8,7 @@ I build practical web experiences and tools that make technology useful for stud
 
 | Project | What it does | Try it |
 | --- | --- | --- |
+| [SiteLens AI Audit Copilot](https://github.com/mohibbhutta/sitelens-ai-audit-copilot) | Static HTML audit with 13 checks and optional local AI repair plans using Ollama. | [Setup guide](https://github.com/mohibbhutta/sitelens-ai-audit-copilot#quick-start) |
 | [Redirect Map Checker](https://github.com/mohibbhutta/redirect-map-checker) | Audits CSV redirect maps for conflicts, duplicates, chains and loops locally. | [Live demo](https://mohibbhutta.github.io/redirect-map-checker/) |
 | [LedgerLite](https://github.com/mohibbhutta/ledgerlite) | Local-first small-business cash-flow dashboard, with filters and CSV export. | [Live demo](https://mohibbhutta.github.io/ledgerlite/) |
 | [Small Business Website Starter](https://github.com/mohibbhutta/small-business-website-starter) | A responsive website template with theme switching and local inquiry drafts. | [Live demo](https://mohibbhutta.github.io/small-business-website-starter/) |
